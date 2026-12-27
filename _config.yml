@@ -66,6 +66,10 @@ include:
   - files
   - /assets/东南大学_陈章昊_计算机技术.pdf
 exclude:
+  - run_server.sh
+  - 启动主页.command
+  - 本地修改指南.md
+  - output
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
