@@ -11,8 +11,8 @@ svg{width:20px;height:20px;flex:none;vertical-align:middle}
 header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .bar,nav,.brand,.links,.links a,.heading,.toggle{display:flex;align-items:center}
 .bar{height:74px;gap:30px}
-.brand{gap:11px;font-size:21px;letter-spacing:-.55px;font-weight:680;margin-right:auto;color:var(--ink)}
-.brand svg{width:39px;height:39px}
+.brand{gap:11px;font-size:20px;letter-spacing:-.45px;font-weight:600;margin-right:auto;color:var(--ink)}
+.brand:hover{text-decoration:none}
 nav{gap:32px;font-size:15px;font-weight:500}
 nav a,header button{color:var(--text)}
 nav a.active,nav a:hover,header button:hover{color:var(--accent);text-decoration:none}
