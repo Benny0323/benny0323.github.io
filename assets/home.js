@@ -17,16 +17,6 @@ for (let i = 0; i < 48; i++) {
 document.querySelectorAll('.arrow').forEach(el => {
   el.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>'
 })
-const toggle = get('#news button')
-function showNews(expanded) {
-  const entries = [...document.querySelectorAll('#updates li')]
-  toggle.hidden = entries.length <= 4
-  toggle.setAttribute('aria-expanded', expanded)
-  toggle.firstElementChild.textContent = expanded ? 'Show less' : 'All news (' + entries.length + ')'
-  entries.slice(4).forEach(item => item.hidden = !expanded)
-}
-showNews(false)
-toggle.onclick = () => showNews(toggle.getAttribute('aria-expanded') !== 'true')
 
 const menu = get('#menu'), more = get('#more'), nav = get('nav')
 function setMenu(open, extra) {
