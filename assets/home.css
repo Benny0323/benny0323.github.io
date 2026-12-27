@@ -27,7 +27,7 @@ nav>a.active:after{content:'';position:absolute;inset:auto 0 -9px;height:2px;bac
 .hero{position:relative;isolation:isolate;background:linear-gradient(105deg,var(--wash) 35%,var(--end));overflow:hidden}
 #wave{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .intro{display:grid;grid-template-columns:64% 36%;align-items:center;padding:66px 0 70px}
-.photo{width:min(78%,284px);aspect-ratio:1;object-fit:cover;border:7px solid #ffffffed;border-radius:50%;box-shadow:0 14px 42px #0a526d2b;justify-self:center}
+.photo{width:min(78%,284px);aspect-ratio:1;overflow:hidden;position:relative;border:7px solid #ffffffed;border-radius:50%;box-shadow:0 14px 42px #0a526d2b;justify-self:center}
 h1,h2,h3{margin:0;color:var(--ink);line-height:1.15}
 h1,h2{font-family:Georgia,"Times New Roman",serif}
 h1{font-size:clamp(42px,4.7vw,68px);letter-spacing:-1.9px}
@@ -61,7 +61,7 @@ h2{font-size:35px;letter-spacing:-.8px}
 .links .solid{font:18px Solid}
 button svg,.links svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bio p{margin:0 0 10px}
-.photo{object-position:center bottom}
+.photo img{position:absolute;width:140%;height:140%;left:-6%;top:-19%;object-fit:cover}
 article{display:grid;grid-template-columns:25% 1fr;gap:30px;align-items:center}
 article+article{border-top:1px solid var(--line);padding-top:26px;margin-top:26px}
 article img{display:block;width:100%;height:154px;object-fit:contain;border:1px solid var(--line);background:white;border-radius:10px;padding:8px}
